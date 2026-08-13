@@ -1,0 +1,14 @@
+{
+  "tv": {
+    "action": [
+      "dispatch-pick",
+      "dispatch-process"
+    ]
+  },
+
+  "pc": {
+    "action": [
+      "dispatch-process"
+    ]
+  }
+}

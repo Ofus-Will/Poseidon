@@ -1,0 +1,130 @@
+{
+  "22a": {
+    "text": [
+      "{pack-22}",
+      "{base-amazon-low-end}"
+    ]
+  },
+  "23a": {
+    "actions": ["dispatch-process"],
+    "text": [
+      "{pack-23}",
+      "{base-amazon-low-end}"
+    ]
+  },
+  "27a": {
+    "text": [
+      "{acc-high-end}",
+      "{base-amazon-high-end}",
+      "{box}",
+      "{box}"
+    ]
+  },
+  "50tvl": {
+    "actions": ["dispatch-pick", "dispatch-process"],
+    "text": ["5063575063929", "{rca}"]
+  },
+  "50tvq": {
+    "actions": ["dispatch-pick", "dispatch-process"],
+    "text": ["5063575067583", "{rca}"]
+  },
+  "55tvl": {
+    "actions": ["dispatch-pick", "dispatch-process"],
+    "text": ["5063575067538", "{rca}"]
+  },
+  "55tvq": {
+    "actions": ["dispatch-pick", "dispatch-process"],
+    "text": ["5063575067606", "{rca}"]
+  },
+  "65tvq": {
+    "actions": ["dispatch-pick", "dispatch-process"],
+    "text": ["5063575067620", "{rca}"]
+  },
+  "70tv": {
+    "actions": ["dispatch-pick", "dispatch-process"],
+    "text": ["5063575067576", "{rca}"]
+  },
+  "acc-high-end": {
+    "text": [
+      "5056692154380",
+      "5055492409027",
+      "5063575058789",
+      "5063575062182",
+      "5063575062694"
+    ]
+  },
+  "acc-low-end": {
+    "text": ["5056692155790", "5056692154380"]
+  },
+  "ax13": {
+    "text": ["ax1300m+bluetooth"]
+  },
+  "ax9": {
+    "text": ["ax900+bluetooth"]
+  },
+  "base-amazon-high-end": {
+    "text": ["{ax13}", "{rca}"]
+  },
+  "base-amazon-low-end": {
+    "text": ["{ax9}", "{rca}"]
+  },
+  "box": {
+    "text": ["604545"]
+  },
+  "dn6": {
+    "text": ["5063575128413-1"]
+  },
+  "login": {
+    "text": ["william.bowes<tab>ThirtySecondTimeTwenty!"]
+  },
+  "pack-22": {
+    "text": [
+      "{acc-low-end}",
+      "{box}",
+      "{box}",
+      "5063575102499"
+    ]
+  },
+  "pack-23": {
+    "text": [
+      "{acc-low-end}",
+      "{box}",
+      "{box}",
+      "5063575102512"
+    ]
+  },
+  "rca": {
+    "text": ["rc_auk"]
+  },
+  "sc": {
+    "enter": false,
+    "text": ["need two {box} added to bom please {tag}"]
+  },
+  "sha": {
+    "text": [
+      "{base-amazon-high-end}",
+      "{box}",
+      "{box}",
+      "{rca}"
+    ]
+  },
+  "sla": {
+    "actions": ["dispatch-pick", "dispatch-process"],
+    "text": ["{box}", "{base-amazon-low-end}"]
+  },
+  "tag": {
+    "enter": false,
+    "text": ["@Liam Steed<sleep:400><tab><sleep:300> @Rabia Rashad<sleep:400><tab>"]
+  },
+  "test1": {
+    "text": ["this is a single-linter test with enter"]
+  },
+  "test2": {
+    "enter": false,
+    "text": ["this is a single-linter test without enter"]
+  },
+  "c22a": {
+    "actions": ["dispatch-pick", "dispatch-process"],
+    "text": ["gradea22inch"]
+  }
+}
